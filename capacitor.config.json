@@ -1,0 +1,9 @@
+{
+  "appId": "uz.jizpmm.sifatlidars",
+  "appName": "Sifatli dars",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

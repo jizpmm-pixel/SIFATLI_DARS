@@ -1,0 +1,11 @@
+{
+  "name": "sifatli-dars",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Sifatli dars — Jizzax viloyati pedagogik mahorat markazi",
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  }
+}
